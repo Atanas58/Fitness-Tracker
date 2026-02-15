@@ -1,0 +1,17 @@
+C:\random_projects\FitnessTracker\FitnessTracker.BL\bin\Debug\net7.0\FitnessTracker.BL.deps.json
+C:\random_projects\FitnessTracker\FitnessTracker.BL\bin\Debug\net7.0\FitnessTracker.BL.dll
+C:\random_projects\FitnessTracker\FitnessTracker.BL\bin\Debug\net7.0\FitnessTracker.BL.pdb
+C:\random_projects\FitnessTracker\FitnessTracker.BL\bin\Debug\net7.0\FitnessTracker.DL.dll
+C:\random_projects\FitnessTracker\FitnessTracker.BL\bin\Debug\net7.0\FitnessTracker.Models.dll
+C:\random_projects\FitnessTracker\FitnessTracker.BL\bin\Debug\net7.0\FitnessTracker.Models.pdb
+C:\random_projects\FitnessTracker\FitnessTracker.BL\bin\Debug\net7.0\FitnessTracker.DL.pdb
+C:\random_projects\FitnessTracker\FitnessTracker.BL\obj\Debug\net7.0\FitnessTracker.BL.csproj.AssemblyReference.cache
+C:\random_projects\FitnessTracker\FitnessTracker.BL\obj\Debug\net7.0\FitnessTracker.BL.GeneratedMSBuildEditorConfig.editorconfig
+C:\random_projects\FitnessTracker\FitnessTracker.BL\obj\Debug\net7.0\FitnessTracker.BL.AssemblyInfoInputs.cache
+C:\random_projects\FitnessTracker\FitnessTracker.BL\obj\Debug\net7.0\FitnessTracker.BL.AssemblyInfo.cs
+C:\random_projects\FitnessTracker\FitnessTracker.BL\obj\Debug\net7.0\FitnessTracker.BL.csproj.CoreCompileInputs.cache
+C:\random_projects\FitnessTracker\FitnessTracker.BL\obj\Debug\net7.0\FitnessTracker.BL.csproj.CopyComplete
+C:\random_projects\FitnessTracker\FitnessTracker.BL\obj\Debug\net7.0\FitnessTracker.BL.dll
+C:\random_projects\FitnessTracker\FitnessTracker.BL\obj\Debug\net7.0\refint\FitnessTracker.BL.dll
+C:\random_projects\FitnessTracker\FitnessTracker.BL\obj\Debug\net7.0\FitnessTracker.BL.pdb
+C:\random_projects\FitnessTracker\FitnessTracker.BL\obj\Debug\net7.0\ref\FitnessTracker.BL.dll

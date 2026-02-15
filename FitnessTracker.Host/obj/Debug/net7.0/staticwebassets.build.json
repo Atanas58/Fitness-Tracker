@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "bO3qPh/NG44P/4CsjMrfVRxCwFgx8rvrtX+CAZxRhGk=",
+  "Source": "FitnessTracker.Host",
+  "BasePath": "_content/FitnessTracker.Host",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
